@@ -7,5 +7,6 @@ cout << "=== Task Manager ===" << endl;
 ShowTasks();
 AddTask();
 EditTask();
+DeleteTask();
 return 0;
 }
